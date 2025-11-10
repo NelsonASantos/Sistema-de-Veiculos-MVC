@@ -1,0 +1,40 @@
+﻿@model List<SistemaDeVeiculosMVC.Models.Veiculo>
+
+@{
+    ViewData["Title"] = "Lista de Veículos";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<p>
+    <a class="btn btn-primary" asp-action="Create">Cadastrar Novo Veículo</a>
+</p>
+
+@if (Model.Count == 0)
+{
+    <p>Nenhum veículo cadastrado ainda.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Tipo</th>
+                <th>Modelo</th>
+                <th>Ano</th>
+                <th>Custo de Revisão</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var v in Model)
+            {
+                <tr>
+                    <td>@v.Tipo</td>
+                    <td>@v.Modelo</td>
+                    <td>@v.Ano</td>
+                    <td>R$ @v.CalcularRevisao().ToString("F2")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

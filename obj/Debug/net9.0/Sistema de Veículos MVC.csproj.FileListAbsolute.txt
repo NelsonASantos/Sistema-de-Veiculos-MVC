@@ -1,0 +1,96 @@
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\bin\Debug\net9.0\appsettings.json
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\bin\Debug\net9.0\Sistema de Veículos MVC.staticwebassets.runtime.json
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\bin\Debug\net9.0\Sistema de Veículos MVC.staticwebassets.endpoints.json
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\bin\Debug\net9.0\Sistema de Veículos MVC.exe
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\bin\Debug\net9.0\Sistema de Veículos MVC.deps.json
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\bin\Debug\net9.0\Sistema de Veículos MVC.runtimeconfig.json
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\bin\Debug\net9.0\Sistema de Veículos MVC.dll
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\bin\Debug\net9.0\Sistema de Veículos MVC.pdb
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\Sistema de Veículos MVC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\Sistema de Veículos MVC.AssemblyInfoInputs.cache
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\Sistema de Veículos MVC.AssemblyInfo.cs
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\Sistema de Veículos MVC.csproj.CoreCompileInputs.cache
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\Sistema de Veículos MVC.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\Sistema de Veículos MVC.RazorAssemblyInfo.cache
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\Sistema de Veículos MVC.RazorAssemblyInfo.cs
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\scopedcss\bundle\Sistema de Veículos MVC.styles.css
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\scopedcss\projectbundle\Sistema de Veículos MVC.bundle.scp.css
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\fnf82kcghk-b9sayid5wm.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\syzan8tgoy-61n19gt1b8.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\8z6znywlq2-xtxxf3hu2r.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\v6cj54tzgj-bqjiyaj88i.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\qeoeaeaozx-c2jlpeoesf.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\no5k7zfo4e-erw9l3u2r3.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\2kd7dt65br-aexeepp0ev.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\wpp1iwt56p-d7shbmvgxk.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\u5xo6d0nz0-ausgxo2sd3.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\0ygg8mz6yl-k8d9w2qqmf.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\vc65002bho-cosvhxvwiu.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\3d7ftv3knm-ub07r2b239.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\u75cbasoon-fvhpjtyr6v.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\k0kepavt45-b7pk76d08c.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\4e4d4tinad-fsbi9cje9m.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\qwetypt13u-rzd6atqjts.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\flmuxceqzg-ee0r1s7dh0.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\tdgscd6lh7-dxx9fxp4il.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\j3zh13j59w-jd9uben2k1.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\oy7bzh89ax-khv3u5hwcm.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\d3vhwhgsvd-r4e9w2rdcm.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\luwwm64zvx-lcd1t2u6c8.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\tmuz79pcl6-c2oey78nd0.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\wctcs4qwog-tdbxkamptv.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\lazilbqoxy-j5mq2jizvt.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\k84lrhqx1d-06098lyss8.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\j7dvcr5wxt-nvvlpmu67g.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\7kyzphl6ih-s35ty4nyc5.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\wcyzl85xmp-pj5nd1wqec.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\jd7ceinpkm-46ein0sx1k.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\jypz8jb62e-v0zj4ognzu.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\gsd4yev7e3-37tfw0ft22.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\ylixxlpjkz-hrwsygsryq.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\hiobz10o0s-pk9g2wxc8p.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\l0ah3hmsp3-ft3s53vfgj.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\4cn1iocf0m-6cfz1n2cew.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\6bkq1b0wyd-6pdc2jztkx.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\d5zxmmff9f-493y06b0oq.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\yht14kvos4-iovd86k7lj.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\tivi4xpaie-vr1egmr9el.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\7g7ku2rdoo-kbrnm935zg.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\ezldfn48rz-jj8uyg4cgr.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\393lznly5p-y7v9cxd14o.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\u7morubzff-notf2xhcfb.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\1b9mbisev5-h1s4sie4z3.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\qo5dicheab-63fj8s7r0e.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\dj1mh6if7x-0j3bgjxly4.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\8lrjr0prol-47otxtyo56.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\dc0i1w5vs4-4v8eqarkd7.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\rfj8lx054v-356vix0kms.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\k971kk688p-83jwlth58m.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\cyqtk3ztmf-mrlpezrjn3.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\w6hdnnra0e-lzl9nlhx6b.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\6ebjujsedm-ag7o75518u.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\o858ovqat2-x0q3zqp4vz.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\pco2xu5bhq-0i3buxo5is.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\puldqkgccp-o1o13a6vjx.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\uhv6ftowz3-ttgo8qnofa.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\7fainzms4p-2z0ns9nrw6.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\9ka0tb1s5h-muycvpuwrr.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\lvpyawusbz-87fc7y1x7t.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\akujjjs2dd-mlv21k5csn.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\1hw2qkhryf-i33hylzphk.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\compressed\5erkfwdrv5-i33hylzphk.gz
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\Sistema de Veículos MVC.dll
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\refint\Sistema de Veículos MVC.dll
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\Sistema de Veículos MVC.pdb
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\Sistema de Veículos MVC.genruntimeconfig.cache
+C:\Users\NelsonAntonio\Desktop\Sistema de Veículos MVC\obj\Debug\net9.0\ref\Sistema de Veículos MVC.dll
